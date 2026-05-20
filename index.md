@@ -83,4 +83,4 @@ Material changes to this policy will be announced in-app and dated above.
 ## Contact
 
 For data deletion requests or privacy questions:
-**sigma.innovationslabs@gmail.com**
+**kandhanseyal@gmail.com**
